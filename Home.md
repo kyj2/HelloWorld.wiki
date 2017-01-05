@@ -1,2 +1,2 @@
-+Welcome to the HelloWorld wiki!
-+[GitHub](https://github.com/)
+Welcome to the HelloWorld wiki!
+[GitHub](https://github.com/)
